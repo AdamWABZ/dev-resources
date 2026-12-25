@@ -28,6 +28,7 @@ A curated list of free tools, APIs, and resources for developers.
 - [Heroicons](https://heroicons.com) - Free SVG icons
 
 ## Learning
+- [JSON number precision (BestJSON)](https://bestjson.com/learn/json-large-numbers) - Written reference on JavaScript numeric precision and JSON identifiers
 - [The Odin Project](https://www.theodinproject.com) - Free full-stack curriculum
 - [CS50](https://cs50.harvard.edu) - Harvard's free intro to CS
 - [roadmap.sh](https://roadmap.sh) - Learning roadmaps for any tech role
